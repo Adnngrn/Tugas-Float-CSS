@@ -1,0 +1,305 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+/**
+ * For modern browsers
+ * 1. The space content is one way to avoid an Opera bug when the
+ *    contenteditable attribute is included anywhere else in the document.
+ *    Otherwise it causes space to appear at the top and bottom of elements
+ *    that are clearfixed.
+ * 2. The use of `table` rather than `block` is only necessary if using
+ *    `:before` to contain the top-margins of child elements.
+ */
+.cf:before,
+.cf:after {
+    content: " "; /* 1 */
+    display: table; /* 2 */
+}
+
+.cf:after {
+    clear: both;
+}
+
+/**
+ * For IE 6/7 only
+ * Include this rule to trigger hasLayout and contain floats.
+ */
+.cf {
+    zoom: 1;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    /* background-color: rgb(13, 62, 123); */
+}
+
+
+
+.container{
+    /* border: 10px double black; */
+    display: table;
+    margin: auto;
+    height: auto;
+}
+
+.header{
+    width: 80vw; height: 50px; background-color: black; display: flex; align-items: center; justify-content: space-between;
+}
+.header ul li{
+    display: inline;
+    margin-right: 15px;
+}
+
+.header ul li a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+.header ul li a:hover{
+    color: rgba(255, 255, 255, 0.721);
+}
+
+
+.landing{
+    width: 80vw;
+    height: 600px;
+    background-image: url(./images/bg-jpn.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    align-items: center;
+    display: flex;
+    /* justify-content: center; */
+}
+.blur-area{
+    color: white;
+    background-color: rgba(0, 0, 0, 0.255);
+    backdrop-filter: blur(5px);
+    border-radius: 15px;
+    padding: 30px;
+    width: 30vw;
+    margin-left: 5vw;
+}
+
+
+.box{
+    width: 20vw;
+    height: 250px;
+    background-color:rgb(204, 204, 204);
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    flex-direction: column;
+}
+.box:first-of-type{
+     background-color:#314964; color: white;
+}
+.box:nth-of-type(2){
+     background-color:#2b2f3c; color: white;
+}
+.box:nth-of-type(3){
+     background-color:#8e5ea2; color: white;
+}
+.box:last-of-type{
+     background-color:#98bec8;
+}
+.box img {
+    width: 110px;
+    transition: transform 0.3s ease;
+}
+.box:hover img {
+    transform: scale(1.2);
+}
+
+
+.mainpage{
+    width: 80vw; height: auto; background-color:#FDF0EC;
+    padding: 40px 0;
+    /* padding: 0 20px; */
+    /* margin-top: 250px; */
+}
+
+.footer{
+    width: 80vw;
+    padding: 10px 0;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+
+.cv{
+    margin: 0 auto;
+    background-color: rgb(255, 255, 255);
+    width: 800px;
+    height: auto;
+    border-radius: 10px;
+    padding: 80px 100px;
+    /* display: flex; */
+}
+
+.cv div div img{
+    width: inherit;
+    border-radius: 5px;
+}
+
+.head-cv{
+    display: flex; gap: 50px;
+}
+
+.profil{
+    /* background-color: #2b2f3c; */
+    /* height: 300px; */
+    margin-top:40px;
+}
+.profil h2{
+    font-weight: bold;
+}
+
+
+.pendidikan{
+    margin-top:40px;
+}
+.pendidikan h2{
+    font-weight: bold;
+}
+
+.pengalaman{
+    margin-top:40px;
+}
+.pengalaman h2{
+    font-weight: bold;
+}
+
+.pengalaman ul li p, h2{
+    font-size: 20px;
+}
+
+
+.proyek{
+    margin-top:40px;
+}
+.proyek h2{
+    font-weight: bold;
+}
+.proyek ul li p, h2{
+    font-size: 20px;
+}
+
+.keterampilan{
+    margin-top:40px;
+}
+.keterampilan h2{
+    font-weight: bold;
+}
+
+
+.card-kontak{
+    /* margin: 0 auto; */
+    background-color: #7290a4;
+    width: 1000px;
+    height: auto;
+    border-radius: 10px;
+    padding: 30px 40px;
+    display: flex;
+}
+/* 
+.card-kontak div form{
+    border-radius: 20px;
+} */
+.card-kontak div form input, textarea{
+    width: 100%;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.card-kontak div ul li span{
+    font-size: 20px;
+}
+
+
+
+.card-kontak form {
+    display: flex;
+    flex-direction: column;
+    /* gap: 5px; */
+}
+
+.card-kontak form label {
+    font-weight: bold;
+    margin-bottom: 4px;
+    display: inline-block;
+    color: #333;
+}
+
+.card-kontak form input[type="text"],
+.card-kontak form textarea {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.card-kontak form input[type="text"]:focus,
+.card-kontak form textarea:focus {
+    border-color: #7290a4;
+    box-shadow: 0 0 4px rgba(114,144,164,0.5);
+}
+
+.card-kontak form input[type="button"] {
+    background-color: #7290a4;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.card-kontak form input[type="button"]:hover {
+    background-color: #577383;
+}
